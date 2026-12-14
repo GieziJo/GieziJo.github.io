@@ -3,10 +3,10 @@
         {
             "title": "Fractional water detection with VIIRS and deep learning to enhance global flood monitoring",
             "authors": "Saunders A., <b>Giezendanner J.</b>, Tellman B., Slayback D., Policelli F., Zhang R., Mukherjee R.",
-            "journal": "Preprint",
-            "year": "2026",
-            "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6554000",
-            "doi": "https://dx.doi.org/10.2139/ssrn.6554000",
+            "journal": "Remote Sensing of Environment",
+            "year": "2027",
+            "link": "https://doi.org/10.1016/j.rse.2026.115826",
+            "doi": "https://doi.org/10.1016/j.rse.2026.115826",
             "image": ""
         },
         {
@@ -19,9 +19,36 @@
             "image": ""
         },
         {
+            "title": "SolarBench: A global solar energy nowcasting benchmark",
+            "authors": "Nie Y., Campbell S., Paletta Q., Zhang L., Jing T., Chaaraoui S., <b>Giezendanner J.</b>, Scott A., Sun T., Feng C., Aragon M., Camier J., Jensen A., Kotthoff F., Yang Y., Ming Y., Li M., Meilinger S., Wu Y., Brandt A., Wang S.",
+            "journal": "Preprint",
+            "year": "2026",
+            "link": "https://arxiv.org/abs/2609.06187",
+            "doi": "https://doi.org/10.48550/arXiv.2609.06187",
+            "image": ""
+        },
+        {
+            "title": "Benchmarking Generative Models for Near-Surface Data Assimilation on Real Station Observations",
+            "authors": "Huang R., Yang Q., <b>Giezendanner J.</b>, Wang S.",
+            "journal": "Preprint",
+            "year": "2026",
+            "link": "https://arxiv.org/abs/2610.00728",
+            "doi": "https://doi.org/10.48550/arXiv.2610.00728",
+            "image": ""
+        },
+        {
+            "title": "Extending Dynamic World Surface Water Mapping to Sentinel-1 with AlphaEarth Embeddings",
+            "authors": "Mukherjee R., Policelli F., Tellman B., Chakraborty TC, <b>Giezendanner J.</b>, Sullivan J. A., Sun N.",
+            "journal": "Preprint",
+            "year": "2026",
+            "link": "https://arxiv.org/abs/2610.06704",
+            "doi": "https://doi.org/10.48550/arXiv.2610.06704",
+            "image": ""
+        },
+        {
             "title": "Conformal Prediction for Generative Models via Adaptive Cluster-Based Density Estimation",
             "authors": "Yang Q., Zhu Q. J., <b>Giezendanner J.</b>, Marzouk Y., Bates S., Wang S.",
-            "journal": "Preprint",
+            "journal": "TMLR",
             "year": "2026",
             "link": "https://arxiv.org/abs/2601.22298",
             "doi": "https://doi.org/10.48550/arXiv.2601.22298",
@@ -73,7 +100,7 @@
             "image": ""
         },
         {
-            "title": "Urban Flood Observations (UFO): A hand-labeled training and validation dataset of post-flood inundation",
+            "title": "Urban Flood Observations: A hand-labeled training and validation dataset of post-flood inundation",
             "authors": "Mukherjee R., Friedrich H., Tellman B., Islam A., Zhang Z., <b>Giezendanner J.</b>, Lall U., Lakshmi V.",
             "journal": "Preprint",
             "year": "2026",
